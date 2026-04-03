@@ -1,0 +1,10 @@
+{
+  "name": "codrag-mcp",
+  "version": "0.0.0",
+  "description": "The Universal Context Model for AI Coding Agents (MCP Server)",
+  "license": "MIT",
+  "private": true,
+  "bin": {
+    "codrag-mcp": "bin/codrag-mcp.js"
+  }
+}
